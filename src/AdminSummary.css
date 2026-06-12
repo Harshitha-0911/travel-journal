@@ -1,0 +1,129 @@
+.admin-summary-container {
+  padding: 2rem;
+  background: #f9fafc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.summary-cards {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2e86de;
+  transition: all 0.3s ease;
+  width: 250px;
+  text-align: center;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background-color: #eaf4ff;
+  color: #1b4f72;
+}
+
+h3 {
+  margin-top: 2rem;
+  color: #34495e;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.user-table th,
+.user-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.user-table th {
+  background-color: #f2f6fc;
+  color: #34495e;
+  font-weight: bold;
+}
+
+.user-table tr:hover {
+  background-color: #f9fbff;
+}
+
+input[type='text'],
+input[type='email'] {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 90%;
+}
+
+.edit-btn,
+.delete-btn,
+.save-btn {
+  margin-right: 0.5rem;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.edit-btn {
+  background-color: #f1c40f;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background-color: #d4ac0d;
+}
+
+.save-btn {
+  background-color: #27ae60;
+  color: #fff;
+}
+
+.save-btn:hover {
+  background-color: #1e8449;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+.info-message {
+  margin-top: 1rem;
+  padding: 10px 15px;
+  background-color: #dff9fb;
+  color: #2c3e50;
+  border-left: 4px solid #3498db;
+  border-radius: 6px;
+}

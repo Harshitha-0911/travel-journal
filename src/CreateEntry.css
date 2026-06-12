@@ -1,0 +1,123 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+
+.entry-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  min-height: calc(100vh - 120px);
+  overflow-y: auto;
+}
+
+
+.entry-form {
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+}
+
+
+.entry-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #00796b;
+}
+
+
+.entry-form input[type="text"],
+.entry-form input[type="date"],
+.entry-form input[type="file"],
+.entry-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.entry-form input:focus,
+.entry-form textarea:focus {
+  border-color: #00796b;
+  outline: none;
+}
+
+
+.entry-form button {
+  width: 100%;
+  padding: 1rem;
+  background-color: #00796b;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.entry-form button:hover {
+  background-color: #004d40;
+}
+
+
+.entry-form img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+
+.message {
+  text-align: center;
+  font-weight: bold;
+  padding: 0.75rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.message.success {
+  background-color: #e0f2f1;
+  color: #00796b;
+  border: 1px solid #00796b;
+}
+
+.message.error {
+  background-color: #ffebee;
+  color: #c62828;
+  border: 1px solid #c62828;
+}
+
+
+@media (max-width: 600px) {
+  .entry-form {
+    padding: 1.5rem;
+    border-radius: 15px;
+  }
+
+  .entry-form h2 {
+    font-size: 1.5rem;
+  }
+}

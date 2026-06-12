@@ -1,0 +1,62 @@
+/* Keep as-is */
+.header {
+  width: 100%;
+  background-color: #1f3532;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+/* Container spacing and layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+}
+
+/* Logo */
+.logo {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Navigation bar */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* ✅ Even gap between all nav items including Logout */
+}
+
+/* Links */
+.nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Logout Button */
+.logout-button {
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.logout-button:hover {
+  text-decoration: underline;
+  color: #ffd700;
+}

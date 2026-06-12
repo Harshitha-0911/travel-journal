@@ -1,0 +1,42 @@
+.admin-dashboard {
+  padding: 20px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.entries-list {
+  margin-top: 20px;
+}
+
+.entry-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+.entry-card img {
+  margin-top: 10px;
+}
+
+.delete-comment-btn {
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  margin-left: 10px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-comment-btn:hover {
+  background-color: #d9363e;
+}
+
+.admin-comments ul {
+  padding-left: 20px;
+  margin-top: 5px;
+}
